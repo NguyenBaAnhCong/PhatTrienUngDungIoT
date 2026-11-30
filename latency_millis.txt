@@ -1,0 +1,62 @@
+timestamp,raw_value,converted_value,unit,valid
+999,25.6,25.6,C,1
+2999,25.6,25.6,C,1
+4999,25.6,25.6,C,1
+6999,25.6,25.6,C,1
+8999,25.6,25.6,C,1
+10999,25.6,25.6,C,1
+12999,25.6,25.6,C,1
+14999,25.6,25.6,C,1
+16999,25.6,25.6,C,1
+18999,25.6,25.6,C,1
+20999,25.6,25.6,C,1
+22999,25.6,25.6,C,1
+24999,25.6,25.6,C,1
+26999,25.6,25.6,C,1
+>> CMD,press=27482,resp=27483,latency_ms=1
+>> CMD,press=NA,resp=27484
+>> CMD,press=NA,resp=27499
+>> CMD,press=NA,resp=27520
+>> CMD,press=28890,resp=28891,latency_ms=1
+>> CMD,press=NA,resp=28892
+>> CMD,press=NA,resp=28906
+>> CMD,press=NA,resp=28928
+28999,25.6,25.6,C,1
+30999,25.6,25.6,C,1
+>> CMD,press=31826,resp=31827,latency_ms=1
+>> CMD,press=NA,resp=31828
+>> CMD,press=NA,resp=31843
+>> CMD,press=NA,resp=31864
+>> CMD,press=32496,resp=32497,latency_ms=1
+>> CMD,press=NA,resp=32498
+>> CMD,press=NA,resp=32504
+32999,25.6,25.6,C,1
+>> CMD,press=33080,resp=33081,latency_ms=1
+>> CMD,press=NA,resp=33082
+>> CMD,press=NA,resp=33096
+>> CMD,press=NA,resp=33117
+>> CMD,press=33673,resp=33674,latency_ms=1
+>> CMD,press=NA,resp=33675
+>> CMD,press=NA,resp=33681
+34999,25.6,25.6,C,1
+36999,25.6,25.6,C,1
+38999,25.6,25.6,C,1
+40999,25.6,25.6,C,1
+42999,25.6,25.6,C,1
+44999,25.6,25.6,C,1
+46999,25.6,25.6,C,1
+48999,25.6,25.6,C,1
+50999,25.6,25.6,C,1
+52999,25.6,25.6,C,1
+54999,25.6,25.6,C,1
+56999,25.6,25.6,C,1
+58999,25.6,25.6,C,1
+60999,25.6,25.6,C,1
+62999,25.6,25.6,C,1
+64999,25.6,25.6,C,1
+
+
+66999,NULL,NULL,C,0
+68999,NULL,NULL,C,0
+70999,NULL,NULL,C,0
+
